@@ -1,0 +1,87 @@
+========================
+
+Practica 1
+
+========================
+
+sudo su
+apt update
+apt upgrade
+cat /etc/apt/sources.list
+apt-cache search bashtop
+apt install bashtop
+bastop
+apt remove --purge bashtop
+apt auto remove
+bastop
+
+
+
+==========================
+Practica 2
+==========================
+
+clear
+sudo crontab -e
+lear
+clear
+sudo crontab -e
+ls /lmp
+ls /tmp
+sudo at 4
+sudo at +1 minute
+sudo at now +1 minute
+sudo at now +1 minute
+sudo su
+history
+
+65,exit
+66,at now +1 minute
+67,apt install at
+68,at now +1 minute
+69,ls /tmp
+70,history
+
+==========================
+
+Practica 3
+
+==========================
+lsbk
+lsblk
+sudo fdisk /dev/sdb
+lsblk
+sudo mkfs.ext4 /dev/sdb1
+cd /Desktop
+pwd
+cd Desktop
+mkdir DiscoNuevo
+sudo mount /dev/sdb1 /escritorio/
+sudo mount /dev/sdb1 /escritorio/DiscoNuevo
+sudo mount /dev/sdb1 ~/escritorio/DiscoNuevo
+sudo mount /dev/sdb1 /escritorio/DiscoNuevo
+sudo mount /dev/sdb1 /Desktop/DiscoNuevo
+sudo mount /dev/sdb1 ~/Desktop/DiscoNuevo
+cd DiscoNuevo/
+touch AdrianAlcantara.txt
+touch Adrian.txt
+exit
+cd Desktop
+cd DiscoNuevo/
+cd ..
+ls -l
+cd DiscoNuevo/
+nano adrianalcantara.txt
+cd ..
+sudo chmod 777 DiscoNuevo/
+cd DiscoNuevo/
+nano adrianalcantara.txt
+ls
+sudo touch AdrianAlcantara.txt
+ls
+cd ..
+sudo umount ~/Desktop/DiscoNuevo
+sudo mount /dev/sdb1 /mnt/
+cd /mnt
+ls
+history
