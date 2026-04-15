@@ -26,41 +26,46 @@ sudo crontab -e
 lear
 clear
 sudo crontab -e
-ls /lmp
+#Dentro de crontab escribir las tareas
+0 23 * * * apt update && apt upgrade -y
+0 3 * * 0 /bin/reboot
+
+Campo,Significado,Rango
+1,Minuto,0 - 59
+2,Hora,0 - 23
+3,Día del mes,1 - 31
+4,Mes,1 - 12
+5,Día de la semana,0 - 6 (0 suele ser domingo)
+
+
 ls /tmp
-sudo at 4
-sudo at +1 minute
-sudo at now +1 minute
-sudo at now +1 minute
-sudo su
+exit
+at now +1 minute
+apt install at
+at now +1 minute
+#dentro de at escribir lo que se va a ejecutar
+rm -rf /tmp* #el asterisco para que solo se elimine el contenido y no la carpeta
+ls /tmp
 history
 
-65,exit
-66,at now +1 minute
-67,apt install at
-68,at now +1 minute
-69,ls /tmp
-70,history
 
 ==========================
 
 Practica 3
 
 ==========================
-lsbk
+#mostrar los discos y las particiones
 lsblk
+#para crear una particion
 sudo fdisk /dev/sdb
+#colocar lo siguiente para crear la particion 
+n-p-1 y w para salir
 lsblk
+#para formatear la particion
 sudo mkfs.ext4 /dev/sdb1
-cd /Desktop
 pwd
 cd Desktop
 mkdir DiscoNuevo
-sudo mount /dev/sdb1 /escritorio/
-sudo mount /dev/sdb1 /escritorio/DiscoNuevo
-sudo mount /dev/sdb1 ~/escritorio/DiscoNuevo
-sudo mount /dev/sdb1 /escritorio/DiscoNuevo
-sudo mount /dev/sdb1 /Desktop/DiscoNuevo
 sudo mount /dev/sdb1 ~/Desktop/DiscoNuevo
 cd DiscoNuevo/
 touch AdrianAlcantara.txt
